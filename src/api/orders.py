@@ -17,6 +17,7 @@ def order_summary() -> list[OrderSummary]:
             "SELECT id, customer FROM orders ORDER BY id"
         ).fetchall()
         print(f"Summarizing {len(orders)} orders")
+        print(f"DEBUG order IDs: {[order['id'] for order in orders]}")
         for order in orders:
             count = connection.execute(
                 "SELECT COUNT(*) FROM order_items WHERE order_id = ?",
