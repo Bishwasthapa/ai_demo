@@ -1,0 +1,9 @@
+# Local Codex safety defaults for this demo repository.
+sandbox_mode = "workspace-write"
+approval_policy = "on-request"
+
+# Register the local read-only PR review MCP with:
+#   codex mcp add local-pr-review -- python /absolute/path/to/demo-repo/mcp_server.py
+# The server exposes only the current checkout's tracked diff and changed files.
+# Keep only high-signal MCP servers active; tools add schemas and their results
+# add context when called.
